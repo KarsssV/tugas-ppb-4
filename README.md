@@ -61,17 +61,37 @@ Menggunakan teknologi AI dari Google untuk meningkatkan akurasi pembacaan teks.
 ---
 
 ## Screenshots
-<img width="523" height="1280" alt="image" src="https://github.com/user-attachments/assets/b958892c-e850-44ba-b26c-b66fff212320" />
 
-<img width="523" height="1280" alt="image" src="https://github.com/user-attachments/assets/fa7d8efe-feb9-4b03-a5a8-066f7efc053a" />
+## Screenshots
 
-<img width="523" height="1280" alt="image" src="https://github.com/user-attachments/assets/7dd42e08-aa08-451b-beb1-792e642fbdee" />
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/b958892c-e850-44ba-b26c-b66fff212320" width="220"/>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/fa7d8efe-feb9-4b03-a5a8-066f7efc053a" width="220"/>
+    </td>
+  </tr>
 
-<img width="523" height="1280" alt="image" src="https://github.com/user-attachments/assets/37f7d4ad-2f62-4474-b167-e1cbb4b85d50" />
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/7dd42e08-aa08-451b-beb1-792e642fbdee" width="220"/>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/37f7d4ad-2f62-4474-b167-e1cbb4b85d50" width="220"/>
+    </td>
+  </tr>
 
-<img width="523" height="1280" alt="image" src="https://github.com/user-attachments/assets/8efcac1f-2b30-43f7-a91a-803a26366137" />
-
-<img width="523" height="1280" alt="image" src="https://github.com/user-attachments/assets/86298eb1-e346-4f53-bf24-3c77de1dbacf" />
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/8efcac1f-2b30-43f7-a91a-803a26366137" width="220"/>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/86298eb1-e346-4f53-bf24-3c77de1dbacf" width="220"/>
+    </td>
+  </tr>
+</table>
 
 
 
