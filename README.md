@@ -1,17 +1,79 @@
-# book_quotes
+# Book Quotes Scanner
 
-A new Flutter project.
+Aplikasi mobile berbasis Flutter yang membantu pengguna menyimpan kutipan favorit dari buku secara digital dengan cepat, praktis, dan cerdas. Aplikasi ini memanfaatkan teknologi AI berbasis OCR (*Optical Character Recognition*) untuk membaca teks langsung dari gambar halaman buku tanpa perlu mengetik ulang secara manual.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- **Smart Scan (AI Powered)**  
+  Menggunakan Google ML Kit Text Recognition untuk mengekstrak teks dari foto halaman buku secara otomatis.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- **Local Storage**  
+  Menyimpan data kutipan secara lokal menggunakan SQLite sehingga data tetap aman dan dapat diakses kapan saja.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Quote Details**  
+  Pengguna dapat menyimpan informasi tambahan seperti judul buku, nomor halaman, dan nama karakter.
+
+- **Copy to Clipboard**  
+  Kutipan dapat langsung disalin ke clipboard untuk dibagikan ke media sosial atau aplikasi pesan.
+
+- **Clean UI Design**  
+  Tampilan antarmuka dibuat sederhana, estetik, dan nyaman digunakan.
+
+---
+
+## Tech Stack
+
+- **Framework:** Flutter (Dart)
+- **AI / OCR:** Google ML Kit Text Recognition
+- **Database:** Sqflite (SQLite)
+- **Architecture:** Edge Computing
+
+---
+
+## Advantages
+
+### 1. Efficient and Fast
+Proses digitalisasi kutipan menjadi lebih cepat karena pengguna hanya perlu memindai halaman buku.
+
+### 2. Privacy Focused
+Semua proses OCR dilakukan langsung di perangkat (*on-device*), sehingga data pengguna tidak dikirim ke server cloud.
+
+### 3. Offline Support
+Aplikasi tetap dapat digunakan tanpa koneksi internet setelah model OCR tersedia di perangkat.
+
+### 4. High Accuracy
+Menggunakan teknologi AI dari Google untuk meningkatkan akurasi pembacaan teks.
+
+---
+
+## How to Use
+
+1. Buka aplikasi.
+2. Klik tombol **Scan Buku**.
+3. Pilih gambar dari **Camera** atau **Gallery**.
+4. Tunggu proses OCR selesai membaca teks.
+5. Edit hasil scan jika diperlukan.
+6. Tambahkan detail buku, halaman, dan character.
+7. Klik **Simpan** untuk menyimpan kutipan.
+
+---
+
+## Screenshots
+<img width="523" height="1280" alt="image" src="https://github.com/user-attachments/assets/b958892c-e850-44ba-b26c-b66fff212320" />
+
+<img width="523" height="1280" alt="image" src="https://github.com/user-attachments/assets/fa7d8efe-feb9-4b03-a5a8-066f7efc053a" />
+
+<img width="523" height="1280" alt="image" src="https://github.com/user-attachments/assets/7dd42e08-aa08-451b-beb1-792e642fbdee" />
+
+<img width="523" height="1280" alt="image" src="https://github.com/user-attachments/assets/37f7d4ad-2f62-4474-b167-e1cbb4b85d50" />
+
+<img width="523" height="1280" alt="image" src="https://github.com/user-attachments/assets/8efcac1f-2b30-43f7-a91a-803a26366137" />
+
+<img width="523" height="1280" alt="image" src="https://github.com/user-attachments/assets/86298eb1-e346-4f53-bf24-3c77de1dbacf" />
+
+
+
+
+
